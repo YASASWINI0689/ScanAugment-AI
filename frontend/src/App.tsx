@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { LayoutDashboard, Upload, SlidersHorizontal, Sparkles, Images, ScanText, BarChart3, PackageOpen, FileText, Settings as Cog, Menu, X, ScanLine, ClipboardCheck, ShieldCheck, UserRound, GitCompareArrows, TextSearch, Activity, GraduationCap } from "lucide-react";
+import { LayoutDashboard, Upload, SlidersHorizontal, Sparkles, Images, ScanText, BarChart3, PackageOpen, Settings as Cog, Menu, X, ScanLine, ClipboardCheck, UserRound, GitCompareArrows, TextSearch, Activity } from "lucide-react";
 import { ToastProvider, DocProvider } from "./components/ui";
 import { api, token } from "./api";
 import Dashboard from "./pages/Dashboard"; import UploadPage from "./pages/UploadPage"; import Studio from "./pages/Studio"; import Generative from "./pages/Generative";
@@ -10,7 +10,7 @@ import AuthFlow from "./pages/Auth"; import GroundTruth from "./pages/GroundTrut
 const NAV = [
   ["dashboard", "Dashboard", LayoutDashboard], ["upload", "Upload & Library", Upload], ["quality", "Quality Analyzer", Activity], ["studio", "Augmentation Studio", SlidersHorizontal],
   ["generative", "AI Image Generation", Sparkles], ["gallery", "Generated Images", Images], ["ocr", "OCR Testing", ScanText], ["comparison", "OCR Comparison", GitCompareArrows], ["errors", "Error Highlighting", TextSearch],
-  ["analytics", "Analytics", BarChart3], ["groundtruth", "Ground Truth", ClipboardCheck], ["dataset", "Dataset Generator", PackageOpen], ["validation", "Dataset Validation", ShieldCheck], ["training", "External Training Export", GraduationCap], ["reports", "Reports", FileText], ["profile", "Profile", UserRound], ["settings", "Settings", Cog],
+  ["analytics", "Analytics", BarChart3], ["groundtruth", "Ground Truth", ClipboardCheck], ["dataset", "Dataset Generator", PackageOpen], ["profile", "Profile", UserRound], ["settings", "Settings", Cog],
 ] as const;
 
 function Workspace({user,onUser,onLogout}: any) {
